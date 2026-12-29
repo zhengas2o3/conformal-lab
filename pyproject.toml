@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conformal-lab"
+version = "0.1.0"
+description = "Split conformal prediction toolkit in pure Python: regression intervals, LAC/APS classification sets, Mondrian calibration"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["conformal prediction", "uncertainty quantification", "calibration", "prediction intervals"]
+
+[project.scripts]
+conformal-lab = "conformal_lab.cli:main"
+
+[tool.setuptools]
+packages = ["conformal_lab"]
